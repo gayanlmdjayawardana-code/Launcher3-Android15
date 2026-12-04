@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    The effective API 35 color definitions live in res/values/colors.xml.
+    This file is intentionally empty to avoid duplicate definitions in the same
+    source set.
+-->
+<resources xmlns:android="http://schemas.android.com/apk/res/android">
+</resources>
