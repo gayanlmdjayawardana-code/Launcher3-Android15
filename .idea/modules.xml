@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <!--
+      Modules are managed by the Gradle build (settings.gradle.kts / Launcher3/build.gradle.kts).
+      The previous AOSP-style .iml entries were removed so Android Studio can import the
+      Gradle project properly.
+    -->
+  </component>
+</project>
